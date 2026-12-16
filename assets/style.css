@@ -6,8 +6,8 @@
 @font-face{font-family:"Figtree";src:url("fonts/figtree-latin-600-normal.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}
 
 :root{
-  --g9:#0b2216; --g8:#0f2d1e; --g7:#163d29; --g6:#1f5238;
-  --cream:#f6f0e1; --cream2:#eee5cf; --cream3:#e4d9bd;
+  --g9:#0f2216; --g8:#1a3822; --g7:#234a2e; --g6:#2d5d3b;
+  --cream:#f6f0e2; --cream2:#ede2d3; --cream3:#e4d9bd;
   --sage:#bcd08a; --sage2:#d8e4b4; --apple:#cfe099;
   --ink:#14261c; --muted:#546458; --line:rgba(20,38,28,.14);
   --display:"Instrument Serif","Iowan Old Style",Georgia,serif;
@@ -98,7 +98,7 @@ section.block{padding:clamp(56px,8vw,120px) 0}
 .compare .arrow{font-family:var(--display);font-size:44px;color:var(--g6);padding-bottom:30px}
 .compare figure{margin:0;text-align:center}
 .compare figcaption,.shelf-cap{font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:16px;text-align:center}
-.compare .one{width:100%;aspect-ratio:1/1;border-radius:18px;background-image:url("packshot.png");background-size:150%;background-position:50% 62%}
+.compare .one{width:100%;aspect-ratio:1/1;border-radius:18px;background-image:url("packshot.png");background-size:112%;background-position:50% 55%}
 
 .taste .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
 .taste .big{font-family:var(--display);font-size:clamp(40px,5vw,72px);line-height:1.02}
@@ -130,8 +130,8 @@ section.block{padding:clamp(56px,8vw,120px) 0}
 .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
 .thumbs div{aspect-ratio:1/1;border-radius:18px;background-color:var(--cream2);background-image:url("packshot.png");background-repeat:no-repeat;box-shadow:inset 0 0 0 1px var(--line)}
 .thumbs .t1{background-size:100%;border:2px solid var(--g8)}
-.thumbs .t2{background-size:240%;background-position:50% 66%}
-.thumbs .t3{background-size:240%;background-position:50% 12%}
+.thumbs .t2{background-size:210%;background-position:50% 36%}
+.thumbs .t3{background-size:210%;background-position:50% 92%}
 .buy h1{font-size:clamp(52px,5.6vw,84px);margin-bottom:6px}
 .buy .sub{font-family:var(--display);font-style:italic;font-size:clamp(22px,2vw,28px);color:var(--g6);margin:0 0 22px}
 .price{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
